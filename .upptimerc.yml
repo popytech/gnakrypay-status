@@ -1,31 +1,29 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: popytech
+repo: gnakrypay-status
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+  - name: API
+    url: https://api.gnakrypay.com/docs/openapi.json
+  - name: Site public
+    url: https://www.gnakrypay.com
+  - name: Tableau de bord
+    url: https://www.gnakrypay.com/login
+  - name: Documentation
+    url: https://www.gnakrypay.com/docs
+
+assignees:
+  - popytech
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
+  cname: status.gnakrypay.com
+  logoUrl: https://www.gnakrypay.com/brand/gnakry-pay-couleur.svg
+  name: Statut GnakryPay
+  introTitle: "**Statut des services GnakryPay**"
+  introMessage: L'état de l'API, du site et du tableau de bord, vérifié toutes les cinq minutes. L'historique des incidents est conservé ici.
   navbar:
-    - title: Status
+    - title: Statut
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    - title: GnakryPay
+      href: https://www.gnakrypay.com
+    - title: Documentation
+      href: https://www.gnakrypay.com/docs
